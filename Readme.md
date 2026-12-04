@@ -1,21 +1,5 @@
 <p align="center">
-  <img src="./assets/profile_banner.png" alt="Spidey banner" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/ascii_title.svg" alt="ABHIRAM in ASCII with a spider swinging on a web" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=FF3366&center=true&vCenter=true&width=520&lines=Swingin'+through+code+webs;With+great+power+comes+clean+code;Full-Stack+Python+%26+GenAI+Enthusiast;Squashing+bugs%2C+saving+codebases" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center"><img src="./assets/ascii_divider.svg" alt="" width="100%" /></p>
-
-<p align="center">
-  <img src="./assets/ascii_about.svg" alt="Terminal: whoami, location, passions, focus" width="100%" />
+  <img src="./assets/ascii_hero.svg" alt="ASCII spider dropping onto a glowing web" width="100%" />
 </p>
 
 <p align="center"><img src="./assets/ascii_divider.svg" alt="" width="100%" /></p>
@@ -31,11 +15,8 @@
 
 <p align="center"><img src="./assets/ascii_divider.svg" alt="" width="100%" /></p>
 
-<h3 align="center">📊 GitHub Stats</h3>
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abhi963007&show_icons=true&hide_border=true&bg_color=0B0B0F&title_color=FF3366&icon_color=00E5FF&text_color=E6E6E6&ring_color=FF3366" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhi963007&layout=compact&hide_border=true&bg_color=0B0B0F&title_color=FF3366&text_color=E6E6E6" alt="Top languages" />
+  <img src="./assets/ascii_stats.svg" alt="Language web and GitHub stats" width="100%" />
 </p>
 
 <h3 align="center">🐍 Contribution Web</h3>
