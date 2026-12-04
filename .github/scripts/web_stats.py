@@ -16,6 +16,8 @@ for r in repos:
     except Exception: pass
 try: commits=api(f"/search/commits?q=author:{USER}&per_page=1")["total_count"]
 except Exception: commits=None
+IGNORE={'Smali','Cython'}  # decompiled / generated code, not hand-written
+for k in IGNORE: langs.pop(k,None)
 top=langs.most_common(6)
 total=sum(v for _,v in top) or 1
 BG="#0b0b0f"; RED="#ff3366"; CY="#00e5ff"; DIM="#3a3a4a"; TXT="#e6e6e6"
@@ -33,7 +35,7 @@ for i,(k,v) in enumerate(tiles):
     b+=f'<text x="30" y="{y+40}" font-size="12" fill="{CY}" {FONT} xml:space="preserve">| {k.ljust(18)}|</text>'
     b+=f'<text x="30" y="{y+53}" font-size="12" fill="{DIM}" {FONT} xml:space="preserve">+--------------------+</text></g>'
 # radar web
-cx,cy,R=620,205,140
+cx,cy,R=620,195,118
 n=max(len(top),3)
 def pt(i,r): a=-math.pi/2+2*math.pi*i/n; return cx+r*math.cos(a),cy+r*math.sin(a)
 for k in range(1,6):
