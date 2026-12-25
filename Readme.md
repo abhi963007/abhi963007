@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/ascii_hero.svg" alt="ASCII spider dropping onto a glowing web" width="100%" />
+</p>
+
 # Hi, I'm Abhiram 👋
 
 I'm a developer. Welcome to my GitHub profile — feel free to explore my repositories.
